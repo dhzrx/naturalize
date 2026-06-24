@@ -173,13 +173,7 @@ naturalize/
 └── LICENSE                ← MIT (with original-author attribution preserved)
 ```
 
-## Inspired by
-
-This is a rebrand and multi-platform repackaging of [@blader's `humanizer`](https://github.com/blader/humanizer) — the original Claude Code skill that this work builds on. The pattern catalog itself comes from [Wikipedia's "Signs of AI writing"](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) guide, maintained by WikiProject AI Cleanup. If you find this useful, the upstream is worth a star.
-
-Naturalize's contribution on top of the original:
-
-- Rebranded for shared team use across organizations.
+## Changelog
 - Added standalone system-prompt format for ChatGPT, Hermes, and any OpenAI-compatible runtime.
 - Added Cursor and Windsurf IDE rule files.
 - Added working API examples (Python + curl).
